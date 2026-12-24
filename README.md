@@ -1,5 +1,7 @@
 # adguard-vpn-docker-gateway
 
+<img src="docs/media/adguard-vpn-docker-gateway.gif" width="100%" alt="A tour in 26 seconds. Containers use the tunnel of the gateway, the kill switch blocks them when the VPN drops, one line adds a container">
+
 Route any Docker container through **AdGuard VPN**, with a kill switch. The official AdGuard VPN CLI runs in a small gateway container; other containers share its network and can only reach the internet through the tunnel. If the VPN drops, their traffic is blocked instead of leaking over your normal connection.
 
 Popular VPN gateway images like gluetun cover many providers, but as far as I know not AdGuard VPN. This repository fills that gap with plain Debian, the official CLI and a few lines of shell. qBittorrent is included as an example; any other service works the same way.
